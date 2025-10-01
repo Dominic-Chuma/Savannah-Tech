@@ -1,0 +1,10 @@
+[
+  {
+    "id": "s3-bucket-logs",
+    "type": "aws_s3_bucket",
+    "region": "us-west-2",
+    "env": "prod",
+    "cost": "low",
+    "latency": "low"
+  }
+]
